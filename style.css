@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: arial,sans-serif;
+    background-color: #eeeaff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background-color: aliceblue;
+    width: 90%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px #ccc;
+}
+h1{
+    color: #d954b1;
+    margin-bottom: 15px;
+}
+.container p{
+    margin-bottom: 20px;
+}
+label{
+    display: block;
+    margin-bottom: 10px;
+}
+select{
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #d954ba;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+button{
+    padding:12px 20px;
+    background-color: #a954b1;
+    color: white;
+    border: none;
+    border-radius: pointer;
+    cursor: pointer;
+    margin-top: 15px;
+}
+button:hover{
+    background-color: #b5369e;
+
+}
+.challenge-Box{
+    background-color: #f3f0ff;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+h2{
+    color: #6854d9;
+    margin-bottom: 15px;
+}
+#message{
+    color: green;
+    font-weight: bold;
+    margin-top: 20px;
+}
+@media (max-widh:600px){
+    .container{
+        width: 95%;
+        padding: 20px;
+    }
+}

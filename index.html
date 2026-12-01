@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Study Challenge</h1>
+        <p>Choose your subject and get a challenge!</p>
+        <label for="subject">choose a subject:</label>
+        <select id="subject">
+            <option value="">select a subject</option>
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="JavaScript">JavaScript</option>
+            <option value="Math">Math</option>
+        </select>
+        <button id="generate">
+            Generate Challenge
+        </button>
+
+    
+    <div class="challenge-Box">
+        <h2>Your challenge</h2>
+        <p id="challenge">
+            Your challenge will apear here!
+        </p>
+    </div>
+    <button id="completed">
+        Challenge completed
+    </button>
+    <p id="message"></p>
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>
