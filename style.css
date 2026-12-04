@@ -31,31 +31,13 @@ label{
     display: block;
     margin-bottom: 10px;
 }
-select{
-    width: 100%;
-    padding: 13px;
-    margin-top: 15px;
-    border: none;
-    border-radius: 8px;
-    background-color: #d954ba;
-    color: white;
-    cursor: pointer;
-    font-size: 15px;
-}
-button{
-    padding:12px 20px;
-    background-color: #a954b1;
-    color: white;
-    border: none;
-    border-radius: pointer;
-    cursor: pointer;
-    margin-top: 15px;
-}
-button:hover{
-    background-color: #b5369e;
 
-}
-.challenge-Box{
+
+
+
+
+
+.card{
     background-color: #f3f0ff;
     padding: 25px;
     margin-top: 25px;
